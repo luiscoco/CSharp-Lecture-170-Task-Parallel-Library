@@ -1,0 +1,28 @@
+<Solution>
+  <Folder Name="/examples/">
+    <Project Path="examples/Prompt01.TplPlayground/Prompt01.TplPlayground.csproj" />
+    <Project Path="examples/Prompt02.TaskFoundation/Prompt02.TaskFoundation.csproj" />
+    <Project Path="examples/Prompt03.TaskRunThreadPool/Prompt03.TaskRunThreadPool.csproj" />
+    <Project Path="examples/Prompt04.SequentialVsWhenAll/Prompt04.SequentialVsWhenAll.csproj" />
+    <Project Path="examples/Prompt05.WhenAnyFallback/Prompt05.WhenAnyFallback.csproj" />
+    <Project Path="examples/Prompt06.ContinueWithVsAsyncAwait/Prompt06.ContinueWithVsAsyncAwait.csproj" />
+    <Project Path="examples/Prompt07.Cancellation/Prompt07.Cancellation.csproj" />
+    <Project Path="examples/Prompt08.ExceptionHandling/Prompt08.ExceptionHandling.csproj" />
+    <Project Path="examples/Prompt09.ParallelLoops/Prompt09.ParallelLoops.csproj" />
+    <Project Path="examples/Prompt10.ParallelOptions/Prompt10.ParallelOptions.csproj" />
+    <Project Path="examples/Prompt11.RaceConditions/Prompt11.RaceConditions.csproj" />
+    <Project Path="examples/Prompt12.ConcurrentCollections/Prompt12.ConcurrentCollections.csproj" />
+    <Project Path="examples/Prompt13.PlinqOverview/Prompt13.PlinqOverview.csproj" />
+    <Project Path="examples/Prompt14.TaskSchedulerTeachingNote/Prompt14.TaskSchedulerTeachingNote.csproj" />
+    <Project Path="examples/Prompt15.AttachedChildTasks/Prompt15.AttachedChildTasks.csproj" />
+    <Project Path="examples/Prompt16.TaskCompletionSourceBridge/Prompt16.TaskCompletionSourceBridge.csproj" />
+    <Project Path="examples/Prompt17.ChannelsProducerConsumer/Prompt17.ChannelsProducerConsumer.csproj" />
+    <Project Path="examples/Prompt18.TplMistakes/Prompt18.TplMistakes.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/TplExamples/TplExamples.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TplExamples.Tests/TplExamples.Tests.csproj" />
+  </Folder>
+</Solution>

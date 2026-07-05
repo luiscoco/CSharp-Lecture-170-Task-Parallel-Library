@@ -1,0 +1,11 @@
+C:\Learn C#\4. Practice Prompts\Lecture 170 - Task Parallel Library\src\TplExamples\bin\Debug\net10.0\TplExamples.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 170 - Task Parallel Library\src\TplExamples\bin\Debug\net10.0\TplExamples.dll
+C:\Learn C#\4. Practice Prompts\Lecture 170 - Task Parallel Library\src\TplExamples\bin\Debug\net10.0\TplExamples.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 170 - Task Parallel Library\src\TplExamples\obj\Debug\net10.0\TplExamples.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 170 - Task Parallel Library\src\TplExamples\obj\Debug\net10.0\TplExamples.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 170 - Task Parallel Library\src\TplExamples\obj\Debug\net10.0\TplExamples.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 170 - Task Parallel Library\src\TplExamples\obj\Debug\net10.0\TplExamples.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 170 - Task Parallel Library\src\TplExamples\obj\Debug\net10.0\TplExamples.dll
+C:\Learn C#\4. Practice Prompts\Lecture 170 - Task Parallel Library\src\TplExamples\obj\Debug\net10.0\refint\TplExamples.dll
+C:\Learn C#\4. Practice Prompts\Lecture 170 - Task Parallel Library\src\TplExamples\obj\Debug\net10.0\TplExamples.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 170 - Task Parallel Library\src\TplExamples\obj\Debug\net10.0\ref\TplExamples.dll
